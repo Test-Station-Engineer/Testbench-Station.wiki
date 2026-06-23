@@ -1,0 +1,24 @@
+When testing a Node90, the operator needs to confirm what kind of Node90 they are working with. The best way to determine that is to look under the node for the Inspextor Product label, as shown below.
+
+<img width="850" height="457" alt="node90_back" src="https://github.com/user-attachments/assets/91338298-7956-495c-a92c-ce592eec992c" />
+
+Here we can see that this is a "CC" node from the "CC0-10" which means we will need to run a CC Node Test. 
+
+Next we need to know the serial number and Rev number of this device: 
+
+<img width="850" height="470" alt="node90" src="https://github.com/user-attachments/assets/2216a84d-664b-4dc0-a57c-bafbe5d625e0" />
+
+So this example will be using:
+
+Serial Number: 35423
+Rev: Rev8
+Node Type: CC
+
+In the terminal for the test station directory, type the following:
+
+```
+python test.py 1 35423 rev8 cc
+```
+
+Note: The "1" here just means the test_id. This value is a temporary holdover from a previous version and it never needs to be changed.
+
