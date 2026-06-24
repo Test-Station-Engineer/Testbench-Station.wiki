@@ -37,6 +37,14 @@ Here are the visual indicators for other Node90 devices:
 python test.py 1 35423 rev8 cv
 ```
 
+Note: Remember to update this to reflect the Rev and Serial Number that you are using, as shown in the CC Node Example above this one.
+
 ## CCUV Node
 
 <img width="850" height="350" alt="node90_ccuv_back" src="https://github.com/user-attachments/assets/fea4e0e5-2539-47a3-a800-63ead38cf78a" />
+
+```
+python test.py 1 40458 rev10 ccuv
+```
+
+Note: Remember to update this to reflect the Rev and Serial Number that you are using, in this case I am using a rev10 with SN 40458.
