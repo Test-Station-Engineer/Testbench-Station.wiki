@@ -1,3 +1,5 @@
+# Finding Parameters (CC Example)
+
 When testing a Node90, the operator needs to confirm what kind of Node90 they are working with. The best way to determine that is to look under the node for the Inspextor Product label, as shown below.
 
 <img width="850" height="457" alt="node90_back" src="https://github.com/user-attachments/assets/91338298-7956-495c-a92c-ce592eec992c" />
