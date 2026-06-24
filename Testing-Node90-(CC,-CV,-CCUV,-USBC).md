@@ -33,3 +33,10 @@ Here are the visual indicators for other Node90 devices:
 <img width="850" height="393" alt="node90_cv" src="https://github.com/user-attachments/assets/8d7d50aa-bedc-4fb9-b01d-0ee814bff086" />
 <img width="850" height="385.3" alt="node90_cv_back" src="https://github.com/user-attachments/assets/b3f2350b-acb0-4280-8fd6-351000935ca4" />
 
+```
+python test.py 1 35423 rev8 cv
+```
+
+## CCUV Node
+
+<img width="1731" height="713" alt="node90_ccuv_back" src="https://github.com/user-attachments/assets/fea4e0e5-2539-47a3-a800-63ead38cf78a" />
