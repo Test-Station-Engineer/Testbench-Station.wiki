@@ -39,4 +39,4 @@ python test.py 1 35423 rev8 cv
 
 ## CCUV Node
 
-<img width="1731" height="713" alt="node90_ccuv_back" src="https://github.com/user-attachments/assets/fea4e0e5-2539-47a3-a800-63ead38cf78a" />
+<img width="850" height="350" alt="node90_ccuv_back" src="https://github.com/user-attachments/assets/fea4e0e5-2539-47a3-a800-63ead38cf78a" />
