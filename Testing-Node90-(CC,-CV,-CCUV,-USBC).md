@@ -26,3 +26,10 @@ python test.py 1 35423 rev8 cc
 
 Note: The "1" here just means the test_id. This value is a temporary holdover from a previous version and it never needs to be changed.
 
+Here are the visual indicators for other Node90 devices:
+
+## CV Node
+
+<img width="850" height="393" alt="node90_cv" src="https://github.com/user-attachments/assets/8d7d50aa-bedc-4fb9-b01d-0ee814bff086" />
+<img width="850" height="385.3" alt="node90_cv_back" src="https://github.com/user-attachments/assets/b3f2350b-acb0-4280-8fd6-351000935ca4" />
+
