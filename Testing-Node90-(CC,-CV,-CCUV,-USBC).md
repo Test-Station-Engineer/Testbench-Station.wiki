@@ -1,4 +1,4 @@
-# Finding Parameters (CC Example)
+# Finding Test Arguements
 
 When testing a Node90, the operator needs to confirm what kind of Node90 they are working with. The best way to determine that is to look under the node for the Inspextor Product label, as shown below.
 
