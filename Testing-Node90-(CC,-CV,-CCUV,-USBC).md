@@ -2,7 +2,7 @@
 
 ## Input Port aka Control Port
 
-<img width="560.33" height="327" alt="Input_Port_Splitter_1" src="https://github.com/user-attachments/assets/270a3eba-fc00-4401-9f11-e215571cd2b0" />
+<img width="850" height="496" alt="Input_Port_Splitter_1" src="https://github.com/user-attachments/assets/270a3eba-fc00-4401-9f11-e215571cd2b0" />
 
 # Finding Test Arguments
 
