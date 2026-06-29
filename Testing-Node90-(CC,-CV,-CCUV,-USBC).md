@@ -9,19 +9,40 @@ Before we set up the load channels, we should ensure that the load machine is re
 First, make sure the load machine screen is on and displaying. If it is off, meaning the screen isn't glowing orange with text, press the 'POWER' button on the bottom left:
 <img width="850" height="640" alt="image" src="https://github.com/user-attachments/assets/cf09dfcd-6f9e-4cc3-8172-046a968f2baa" />
 
+If the 'POWER' button does nothing, call for support. All of the equipment should already be set up before the operator begins testing.
+
 Next, ensure the load input is set to 'OFF' if it is on. In the image above, we can see the load is set to 'OFF.' If it is 'ON', then press the 'Input on/off' button to toggle it 'OFF.' 
 
 
 ## Load Channels
-Ensure the load channels are connected to the node as follows:
+Ensure the load channels are connected to the node as shown from the yellow cables below:
 <img width="850" height="640" alt="image" src="https://github.com/user-attachments/assets/eac66612-c7cf-4b93-9015-5982addfce2d" />
 
-Note 1: It is recommended, but not required, that you match the channel number (CH-#) label on the node to the output_# on the test circuit, as shown above.
+Note 1: It is recommended, but not required, that the operator matches the channel number (CH-#) label on the node to the output_# on the test circuit, as shown above.
+
 Note 2: See the black splitter on one of the 2 output channels? That is used for testing the channel's ability to send data to the input port. Besides the load, that should be the only cable connected to this splitter.
 
 The complete setup should look like this:
 
 <img width="850" height="640" alt="image" src="https://github.com/user-attachments/assets/b31b370f-53a7-493f-a90b-b2d2eb983fea" />
+
+## Ensure Test Station Directory is Open (VS-Code)
+
+Look at the bottom of the screen, at the taskbar. Look for this symbol (VSCode app) and click on it.
+
+<img width="719" height="62" alt="taskbar_vs_code" src="https://github.com/user-attachments/assets/b05c8cb4-bfd2-4431-a7fd-ca9962a995ca" />
+
+If it isn't there, press the Windows key on the keyboard and type "Operator." There should be an application shortcut called "Test Station Operator" appear. Click on it.
+
+<img width="850" height="478" alt="open_test_station_operator" src="https://github.com/user-attachments/assets/7e534286-7236-4880-a2cd-83b7ffd2ec21" />
+
+There should now be a terminal that looks something like this:
+
+<img width="812" height="148" alt="image" src="https://github.com/user-attachments/assets/c2216ab3-67b0-44ca-a301-00ed05c9154f" />
+
+This is where the operator will start and view the test process from. The size of the terminal may vary, but the layout can be expanded if it is too small.
+
+Once this is open and the physical test station is set up, the operator is ready to begin testing. All that is needed now is to know the parameters for the device that needs to be tested. 
 
 # Finding Test Arguments
 
@@ -53,7 +74,8 @@ Note: The "1" here just means the test_id. This value is a temporary holdover fr
 Here are the visual indicators for other Node90 devices:
 
 ## CV Node
-With a CV Node, either of these are valid hints that you are working with a CV node:
+Either of these are visual indicators of a CV node:
+
 <img width="850" height="393" alt="node90_cv" src="https://github.com/user-attachments/assets/8d7d50aa-bedc-4fb9-b01d-0ee814bff086" />
 <img width="850" height="385.3" alt="node90_cv_back" src="https://github.com/user-attachments/assets/b3f2350b-acb0-4280-8fd6-351000935ca4" />
 
@@ -61,7 +83,7 @@ With a CV Node, either of these are valid hints that you are working with a CV n
 python test.py 1 35423 rev8 cv
 ```
 
-Note: Remember to update this to reflect the Rev and Serial Number that you are using, as shown in the CC Node Example above this one.
+Note: Remember to update this to reflect the Rev and Serial Number that is being used, as shown in the CC Node Example above this one.
 
 ## CCUV Node
 
@@ -71,4 +93,20 @@ Note: Remember to update this to reflect the Rev and Serial Number that you are 
 python test.py 1 40458 rev10 ccuv
 ```
 
-Note: Remember to update this to reflect the Rev and Serial Number that you are using, in this case I am using a rev10 with SN 40458.
+Note: Remember to update this to reflect the Rev and Serial Number that is being used. In the above case a rev10 with SN 40458 is being used.
+
+When you have typed out the full test command from the above steps, press 'Enter' to start the test.
+
+# Testing
+
+Now we will focus on what you should see in the terminal during the testing process. 
+
+When you have typed out the full test command from the above steps, remember to press 'Enter' to start the test.
+
+Attached below is a video of what should be happening. Note that this is a CC Node test, and that other types of nodes will look slightly different.
+
+Remember that if at any point an operator is confused or encounters difficulties, they should consult with the test station support specialist or their supervisor for assistance.
+
+https://github.com/user-attachments/assets/edb1d1b3-5c90-4b6c-bf73-4eb3136aefac
+
+
