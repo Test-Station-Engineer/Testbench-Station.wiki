@@ -1,9 +1,5 @@
 # Setup
 
-## Setting Up the Input Port aka Control Port
-To set up the input port aspect of the test station, follow the visual shown below:
-<img width="850" height="496" alt="Input_Port_Splitter_1" src="https://github.com/user-attachments/assets/270a3eba-fc00-4401-9f11-e215571cd2b0" />
-
 ## Load Machine
 Before we set up the load channels, we should ensure that the load machine is ready to go.
 First, make sure the load machine screen is on and displaying. If it is off, meaning the screen isn't glowing orange with text, press the 'POWER' button on the bottom left:
@@ -11,20 +7,29 @@ First, make sure the load machine screen is on and displaying. If it is off, mea
 
 If the 'POWER' button does nothing, call for support. All of the equipment should already be set up before the operator begins testing.
 
-Next, ensure the load input is set to 'OFF' if it is on. In the image above, we can see the load is set to 'OFF.' If it is 'ON', then press the 'Input on/off' button to toggle it 'OFF.' 
+Next, ensure the load input is set to 'OFF' if it is on. In the image above, we can see the load is set to 'OFF.' If it says 'ON', then press the 'Input on/off' button to toggle it 'OFF.' 
 
+## PoE Port
+Plug in the gray PoE cable into the node's 'PoE' port, as shown:
+<img width="850" height="563" alt="poe" src="https://github.com/user-attachments/assets/b6946abb-afbb-4f35-93b6-a611e6333345" />
+
+## Setting Up the Input Port aka Control Port
+To set up the input port aspect of the test station, follow the visual shown below:
+<img width="850" height="496" alt="Input_Port_Splitter_1" src="https://github.com/user-attachments/assets/270a3eba-fc00-4401-9f11-e215571cd2b0" />
 
 ## Load Channels
 Ensure the load channels are connected to the node as shown from the yellow cables below:
 <img width="850" height="640" alt="image" src="https://github.com/user-attachments/assets/eac66612-c7cf-4b93-9015-5982addfce2d" />
 
-Note 1: It is recommended, but not required, that the operator matches the channel number (CH-#) label on the node to the output_# on the test circuit, as shown above.
+It is recommended, but not required, that the operator matches the channel number (CH-#) label on the node to the output_# on the test circuit, as shown here.
 
-Note 2: See the black splitter on one of the 2 output channels? That is used for testing the channel's ability to send data to the input port. Besides the load, that should be the only cable connected to this splitter.
+<img width="850" height="736" alt="output1_and_output2" src="https://github.com/user-attachments/assets/0b84be8f-6b4b-4005-9d82-067d6e0a2084" />
+
+Note: See the black splitter on one of the 2 output channels? That is used for testing the channel's ability to send data to the input port. Besides the load, that should be the only cable connected to this splitter.
 
 The complete setup should look like this:
 
-<img width="850" height="640" alt="image" src="https://github.com/user-attachments/assets/b31b370f-53a7-493f-a90b-b2d2eb983fea" />
+<img width="850" height="640" alt="image" src="https://github.com/user-attachments/assets/54cae353-1699-4b8b-9424-a7856c60a044" />
 
 ## Ensure Test Station Directory is Open (VS-Code)
 
