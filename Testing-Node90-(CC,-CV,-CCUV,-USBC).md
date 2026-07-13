@@ -114,4 +114,80 @@ Remember that if at any point an operator is confused or encounters difficulties
 
 https://github.com/user-attachments/assets/edb1d1b3-5c90-4b6c-bf73-4eb3136aefac
 
+## Troubleshooting
+
+### Sensor / WallSwitch Test Failures
+
+If the **Sensor Test** or **WallSwitch Test** fails during the Node90 test run:
+
+1. **Check the running test output**  
+   Review the failure indicators shown in the terminal or on-screen test UI.  
+   <img width="288" height="103" alt="5117e60f-ed15-46de-a083-1fc4df8bfb91" src="https://github.com/user-attachments/assets/6f3070e1-a941-4635-ad96-770c2c0351e8" />
+   <img width="283" height="107" alt="438c2ccb-d87e-4e5e-a321-fbd14cf6faa3" src="https://github.com/user-attachments/assets/2c9c2a03-3339-4449-83d1-dfa4a37fde92" />
+
+
+2. **Verify the Control Port connection**  
+   - Inspect the **control port cable** on the node.  
+   - Ensure it is fully seated and connected to the correct splitter port.  
+   - If the cable was loose or misconnected, reconnect it and **run the test once more**.
+
+3. **If the control port is connected properly and the test still fails:**  
+   - Mark the node as **FAILED** using a failure sticker.  
+   - Place the node aside for **hardware inspection**.
+
+> **Important:** Even a single failure (Sensor Test, RS485 Test, Load Channel Test, etc.) means the **entire node fails**.
+
+---
+
+### Understanding Pass vs Fail Behavior
+
+#### PASS Condition
+
+A passing node will show:
+
+- All power checks passed  
+- All channel tests passed  
+- All sensor/wallswitch/RS485 tests passed  
+
+You will receive a **popup** prompting you to log the node into the **Passed Nodes Excel Sheet**.
+
+<img width="479" height="447" alt="5e3bf807-e9db-406e-bfc1-f9ec82061ad2" src="https://github.com/user-attachments/assets/bc67e0e8-d562-46b9-9889-85af375d4ae5" />
+
+
+---
+
+#### FAIL Condition
+
+A failing node will show:
+
+- Any failed test (Sensor, RS485, Load Channel, etc.)  
+- A popup prompting you to log the node into the **Failed Nodes Excel Sheet**
+
+Operator actions:
+
+1. **Retry the test once**  
+2. If it fails again:  
+   - Flag the node with a **FAILED sticker**  
+   - Move it to the **hardware check bin**
+
+    <img width="708" height="224" alt="7b285bab-97ad-46bd-b8c6-acddc6e8f71d" src="https://github.com/user-attachments/assets/1644935a-756b-4e0e-8ebe-fbf77e95ed1e" />
+
+
+---
+
+### Quick Failure Checklist
+
+Before flagging a node, verify the following:
+
+- PoE cable fully inserted  
+- Load channels connected to correct outputs  
+- Control port cable seated properly  
+- Splitter orientation correct  
+- Node type entered correctly in the test command  
+- Serial and Rev numbers match the physical label  
+- Test station terminal is running in the correct directory  
+
+If all items check out and the node still fails → **hardware issue**.
+
+
 
