@@ -21,7 +21,8 @@ The first step will involve setting up the connection between the DC In power su
 
 Connect the output of the DC-in component to the 'DC-IN' and ground ('GND') of the Supernode, as shown below. Black goes to 'GND' and Red goes to 'DC-IN.' Use a suitable thin, pointy object to push down the orange plates to secure the wires in the slots. This guide recommends a screwdriver or small needle-nose pliers. **Once again, both the DC-in and the Supernode MUST NOT be powered while this is being done!**
 
-<img width="500" height="500" alt="dc_in_setup_no_poe" src="https://github.com/user-attachments/assets/42abaa9f-0151-4b1e-97ac-07735af5247c" /> <img width="500" height="500" alt="screwdriver_to_dc_in" src="https://github.com/user-attachments/assets/57d3c871-8167-4547-9636-40c08e3f158e" />
+<img width="400" height="400" alt="dc_in_setup_no_poe" src="https://github.com/user-attachments/assets/42abaa9f-0151-4b1e-97ac-07735af5247c" /> 
+<img width="400" height="400" alt="screwdriver_to_dc_in" src="https://github.com/user-attachments/assets/57d3c871-8167-4547-9636-40c08e3f158e" />
 
 ### 2. Input and Output Channels
 
