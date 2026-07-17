@@ -1,4 +1,4 @@
-# Setup (Done by test enginner/supervisor)
+# Setup (Done by Test Engineer/Supervisor)
 
 The setup should be done by the test station engineer or supervisor beforehand. If any part of the supernode test is not set up, the operator must consult the test station engineer or the supervisor.
 
@@ -9,15 +9,46 @@ Here is a quick reference for what the setup should look like. This will be brok
 
 <img width="883.5" height="665" alt="image" src="https://github.com/user-attachments/assets/48311d99-17ae-4301-9505-b9ee49e6ca8b" />
 
+## Plugging in the Next Supernode
 
+It is important to follow these steps in order, so they will be numbered accordingly.
+
+### 1. Connecting DC In
+
+The first step will involve setting up the connection between the DC In power supply and the Supernode. This demonstration will be using a modified Node90 jury rigged for this purpose. This should always be available to the operator, but in the event it is absent, consult the test engineer or supervisor for alternatives.
+
+**CRITICAL: First, make sure that NEITHER the Supernode nor DC-in component are plugged in or powered on while doing this step! This is critical, as missing this step can put you at risk of electric shock!**
+
+Connect the output of the DC-in component to the 'DC-IN' and ground ('GND') of the Supernode, as shown below. Black goes to 'GND' and Red goes to 'DC-IN.' Use a suitable thin, pointy object to push down the orange plates to secure the wires in the slots. This guide recommends a screwdriver or small needle-nose pliers. **Once again, both the DC-in and the Supernode MUST NOT be powered while this is being done!**
+
+<img width="500" height="500" alt="dc_in_setup_no_poe" src="https://github.com/user-attachments/assets/42abaa9f-0151-4b1e-97ac-07735af5247c" />
+<img width="500" height="500" alt="screwdriver_to_dc_in" src="https://github.com/user-attachments/assets/57d3c871-8167-4547-9636-40c08e3f158e" />
+
+### 2. Input and Output Channels
 
 Note the channels on the node, they should be oriented accordingly:
 
 <img width="531.43" height="400" alt="image" src="https://github.com/user-attachments/assets/6c759820-01e8-4388-b332-5162e411a17c" />
 
+### 3. PoE and Control Port
+
+<img width="500" height="500" alt="poe_ctrl_snode" src="https://github.com/user-attachments/assets/26dfc72c-329b-4b5f-8b59-4a6354e4c3ab" />
+
+### 4. Test Arguments 
+
 Note the serial number and Rev here, "R2" means Rev2:
 
 <img width="400" height="400" alt="sn_mac_label_snode" src="https://github.com/user-attachments/assets/3824e867-3dbb-4343-b772-7ca2f9ed5cfe" />
+
+So the test arguments for this particular Supernode are:
+
+SN: 50190
+
+Rev: Rev2
+
+### 5. Optional/Conditional Steps
+
+This is listed as "Optional/Conditional" because it is something you can do before testing, that is not normally required. But depending on the status of the device you are testing, these steps may need to be done. The working test operator will be notified if this is the case, either prior to testing, or if they encounter issues related to it, and troubleshooting by the test engineer calls for it. The test operator should consult the test engineer for further clarification on any of this if they are curious. 
 
 Locate this white cable, labeled 'Data Cable', and keep it in mind as we will need to use it.
 
