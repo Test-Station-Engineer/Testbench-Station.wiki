@@ -53,6 +53,12 @@ Rev: Rev2
 
 This is listed as "Optional/Conditional" because it is something you can do before testing, that is not normally required. But depending on the status of the device you are testing, these steps may need to be done. The working test operator will be notified if this is the case, either prior to testing, or if they encounter issues related to it, and troubleshooting by the test engineer calls for it. The test operator should consult the test engineer for further clarification on any of this if they are curious. 
 
+1. Unplug Control Port to node or test board
+
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/9a313b0d-a2b8-431c-8f5b-ccdbe359a27c" />
+
+2. Power DC-In module in advance - **WARNING: It is critical that [this step is done first and correctly.](https://github.com/Test-Station-Engineer/Testbench-Station/wiki/Testing-SuperNodes#1-connecting-dc-in). Leaving wire ends exposed from a powered device may result in an electric shock. The test operator is to consult the test engineer or supervisor if confused or in need of assistance with this.**
+
 ### 6. DC-In Testing
 
 When the DC-In Test is ready, the test operator should see a prompt that looks like this:
