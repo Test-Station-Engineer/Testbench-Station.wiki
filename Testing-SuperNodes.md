@@ -38,7 +38,8 @@ Note the channels on the node, they should be oriented accordingly:
 
 ### 4. Test Arguments 
 
-Find the node's ID information on the right of 'INSPEXTOR' and above CH5-8. Note the serial number and Rev here, "R2" means Rev2:
+Find the node's ID information on the right of 'INSPEXTOR' and above CH5-8. 
+Note the serial number and Rev here, "R2" means Rev2:
 
 <img width="400" height="400" alt="sn_mac_label_snode" src="https://github.com/user-attachments/assets/3824e867-3dbb-4343-b772-7ca2f9ed5cfe" />
 
@@ -52,6 +53,22 @@ Rev: Rev2
 
 This is listed as "Optional/Conditional" because it is something you can do before testing, that is not normally required. But depending on the status of the device you are testing, these steps may need to be done. The working test operator will be notified if this is the case, either prior to testing, or if they encounter issues related to it, and troubleshooting by the test engineer calls for it. The test operator should consult the test engineer for further clarification on any of this if they are curious. 
 
-Locate this white cable, labeled 'Data Cable', and keep it in mind as we will need to use it.
+### 6. DC-In Testing
+
+When the DC-In Test is ready, the test operator should see a prompt that looks like this:
+
+[Insert DC-In Prompt Image Here]
+
+To set this step up, unplug PoE from the Supernode and make sure the DC-In component is powered and on. 
+
+This guide will assume the DC-In modified node is being used, in which case powering it via a DC injector is required to deliver maximum DC power.
+
+The order at which this is done shouldn't matter, unless later specified by the supervisor. 
+
+[Insert image of unplugged PoE Supernode] [Insert image of Injector plugged into DC-In component]
+
+Next, locate this white cable, labeled 'Data Cable', and plug the other end into the Supernode PoE.
+
+This will give the Supernode an IP address, while the DC-In component is the new power source for the node.
 
 <img width="400" height="400" alt="data_cable" src="https://github.com/user-attachments/assets/cede5b0d-96b2-445c-ba01-9cfff9c16e5c" />
