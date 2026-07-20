@@ -30,13 +30,15 @@ Note the channels on the node, they should be oriented accordingly:
 
 <img width="531.43" height="400" alt="image" src="https://github.com/user-attachments/assets/6c759820-01e8-4388-b332-5162e411a17c" />
 
-### 3. PoE and Control Port
+### 3. Connect PoE and Control Port
+
+**Important Note: It is recommended to plug in PoE first, then plug in the yellow Control Port cable.** This is because sometimes the Supernode has trouble starting up with 
 
 <img width="400" height="400" alt="poe_ctrl_snode" src="https://github.com/user-attachments/assets/26dfc72c-329b-4b5f-8b59-4a6354e4c3ab" />
 
 ### 4. Test Arguments 
 
-Note the serial number and Rev here, "R2" means Rev2:
+Find the node's ID information on the right of 'INSPEXTOR' and above CH5-8. Note the serial number and Rev here, "R2" means Rev2:
 
 <img width="400" height="400" alt="sn_mac_label_snode" src="https://github.com/user-attachments/assets/3824e867-3dbb-4343-b772-7ca2f9ed5cfe" />
 
