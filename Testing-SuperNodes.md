@@ -24,15 +24,15 @@ Connect the output of the DC-in component to the 'DC-IN' and ground ('GND') of t
 <img width="400" height="400" alt="dc_in_setup_no_poe" src="https://github.com/user-attachments/assets/42abaa9f-0151-4b1e-97ac-07735af5247c" /> 
 <img width="400" height="400" alt="screwdriver_to_dc_in" src="https://github.com/user-attachments/assets/57d3c871-8167-4547-9636-40c08e3f158e" />
 
-### 2. Input and Output Channels
-
-Note the channels on the node, they should be oriented accordingly:
+### 2. Connect Supernode Input and Output Channels
 
 <img width="531.43" height="400" alt="image" src="https://github.com/user-attachments/assets/6c759820-01e8-4388-b332-5162e411a17c" />
 
+Note the channels on the node, they should be oriented accordingly.
+
 ### 3. Connect PoE and Control Port
 
-**Important Note: It is recommended to plug in PoE first, then plug in the yellow Control Port cable.** This is because sometimes the Supernode has trouble starting up with 
+**Important Note: It is recommended to plug in PoE first, then plug in the Control Port cable.** This is because sometimes the Supernode has trouble initializing with this connected.
 
 <img width="400" height="400" alt="poe_ctrl_snode" src="https://github.com/user-attachments/assets/26dfc72c-329b-4b5f-8b59-4a6354e4c3ab" />
 
@@ -49,15 +49,15 @@ SN: 50190
 
 Rev: Rev2
 
-### 5. Optional/Conditional Steps
+### 5. Optional / Conditional Steps
 
-This is listed as "Optional/Conditional" because it is something you can do before testing, that is not normally required. But depending on the status of the device you are testing, these steps may need to be done. The working test operator will be notified if this is the case, either prior to testing, or if they encounter issues related to it, and troubleshooting by the test engineer calls for it. The test operator should consult the test engineer for further clarification on any of this if they are curious. 
+This is listed as "Optional / Conditional" because it is something you can do before testing, that is not normally required. But depending on the status of the device you are testing, these steps may need to be done. The working test operator will be notified if this is the case, either prior to testing, or if they encounter issues related to it, and troubleshooting by the test engineer calls for it. The test operator should consult the test engineer for further clarification on any of this if they are curious. 
 
-1. Unplug Control Port to node or test board
+1. Unplug Control Port to Node / Test Board
 
 > <img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/9a313b0d-a2b8-431c-8f5b-ccdbe359a27c" />
 
-2. Power DC-In module in advance - Assuming the modified DC-In node is being used, use the cable marked "Injector PoE" and plug it into the PoE port of this modified node. **WARNING: It is critical that [the "Connect DC-In Output" step is done first and correctly.](https://github.com/Test-Station-Engineer/Testbench-Station/wiki/Testing-SuperNodes#1-connecting-dc-in). Leaving wire ends exposed from a powered device may result in an electric shock. The test operator is to consult the test engineer or supervisor if confused or in need of assistance with this.**
+2. Power DC-In Module in Advance — Assuming the modified DC-In node is being used, use the cable marked "Injector PoE" and plug it into the PoE port of this modified node. **WARNING: It is critical that [the "Connect DC-In Output" step is done first and correctly.](https://github.com/Test-Station-Engineer/Testbench-Station/wiki/Testing-SuperNodes#1-connecting-dc-in). Leaving wire ends exposed from a powered device may result in an electric shock. The test operator is to consult the test engineer or supervisor if confused or in need of assistance with this.**
 
 > <img width="400" height="400" alt="dc_in_poe" src="https://github.com/user-attachments/assets/071536b9-6f36-4eac-9575-28fd45ad0fde" />
 
@@ -65,7 +65,7 @@ This is listed as "Optional/Conditional" because it is something you can do befo
 
 When the DC-In Test is ready, the test operator should see a prompt that looks like this:
 
-[Insert DC-In Prompt Image Here]
+<img width="705" height="204" alt="dc-in_popup" src="https://github.com/user-attachments/assets/bee1984a-9143-4f36-b950-8eb4f0af6ddb" />
 
 To set this step up, unplug PoE from the Supernode and make sure the DC-In component is powered and on. 
 
@@ -73,10 +73,15 @@ This guide will assume the DC-In modified node is being used, in which case powe
 
 The order at which this is done shouldn't matter, unless later specified by the supervisor. 
 
-[Insert image of unplugged PoE Supernode] [Insert image of Injector plugged into DC-In component]
+<img width="400" height="320" alt="Injector_no_poe" src="https://github.com/user-attachments/assets/22295d60-5a1a-4fea-a00a-d3e76810356d" />
 
 Next, locate this white cable, labeled 'Data Cable', and plug the other end into the Supernode PoE.
 
+<img width="400" height="400" alt="data_cable" src="https://github.com/user-attachments/assets/52a2a4f7-39bc-40a5-bb7d-9ec880a33be8" />
+<img width="400" height="400" alt="dc-in_setup_close_up" src="https://github.com/user-attachments/assets/98f293f2-1727-4e53-97b2-6dee345be741" />
+
 This will give the Supernode an IP address, while the DC-In component is the new power source for the node.
 
-<img width="400" height="400" alt="data_cable" src="https://github.com/user-attachments/assets/cede5b0d-96b2-445c-ba01-9cfff9c16e5c" />
+Below is the complete setup:
+
+<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/05c4bec9-a2e2-48ab-8d81-8033890a976f" />
