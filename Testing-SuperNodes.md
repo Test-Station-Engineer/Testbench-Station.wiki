@@ -61,7 +61,7 @@ So the full test script line is this:
 python test.py 1 50190 rev2 super
 ```
 
-If you don't know where to put this, [check out this page](https://github.com/Test-Station-Engineer/Testbench-Station/wiki/Testing-Node90-(CC,-CV,-CCUV,-USBC)#ensure-test-station-directory-is-open-vs-code).
+If you don't know where to put this, [check out this page](https://github.com/Test-Station-Engineer/Testbench-Station/wiki/Testing-Node90-(CC,-CV,-CCUV,-USBC)#ensure-test-station-directory-is-open-vs-code). Press Enter to run the command and start the test.
 
 ---
 
