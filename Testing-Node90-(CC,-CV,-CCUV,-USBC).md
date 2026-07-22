@@ -3,7 +3,8 @@
 ## Load Machine
 Before we set up the load channels, we should ensure that the load machine is ready to go.
 First, make sure the load machine screen is on and displaying. If it is off, meaning the screen isn't glowing orange with text, press the 'POWER' button on the bottom left:
-<img width="850" height="640" alt="image" src="https://github.com/user-attachments/assets/cf09dfcd-6f9e-4cc3-8172-046a968f2baa" />
+
+<img width="531.25" height="400" alt="image" src="https://github.com/user-attachments/assets/cf09dfcd-6f9e-4cc3-8172-046a968f2baa" />
 
 If the 'POWER' button does nothing, call for support. All of the equipment should already be set up before the operator begins testing.
 
@@ -11,25 +12,30 @@ Next, ensure the load input is set to 'OFF' if it is on. In the image above, we 
 
 ## PoE Port
 Plug in the gray PoE cable into the node's 'PoE' port, as shown:
-<img width="850" height="563" alt="poe" src="https://github.com/user-attachments/assets/b6946abb-afbb-4f35-93b6-a611e6333345" />
+
+<img width="783.62" height="400" alt="poe" src="https://github.com/user-attachments/assets/2fc3dcd1-0e6a-45cc-b55e-0840a12897e7" />
 
 ## Setting Up the Input Port aka Control Port
 To set up the input port aspect of the test station, follow the visual shown below:
-<img width="850" height="496" alt="Input_Port_Splitter_1" src="https://github.com/user-attachments/assets/270a3eba-fc00-4401-9f11-e215571cd2b0" />
+
+<img width="604" height="400" alt="Input_Port_Splitter_1" src="https://github.com/user-attachments/assets/270a3eba-fc00-4401-9f11-e215571cd2b0" />
 
 ## Load Channels
 Ensure the load channels are connected to the node as shown from the yellow cables below:
-<img width="850" height="640" alt="image" src="https://github.com/user-attachments/assets/eac66612-c7cf-4b93-9015-5982addfce2d" />
+
+<img width="531.25" height="400" alt="image" src="https://github.com/user-attachments/assets/eac66612-c7cf-4b93-9015-5982addfce2d" />
+
+---
 
 It is recommended, but not required, that the operator matches the channel number (CH-#) label on the node to the output_# on the test circuit, as shown here.
 
-<img width="850" height="736" alt="output1_and_output2" src="https://github.com/user-attachments/assets/0b84be8f-6b4b-4005-9d82-067d6e0a2084" />
+<img width="462" height="400" alt="output1_and_output2" src="https://github.com/user-attachments/assets/0b84be8f-6b4b-4005-9d82-067d6e0a2084" />
 
 Note: See the black splitter on one of the 2 output channels? That is used for testing the channel's ability to send data to the input port. Besides the load, that should be the only cable connected to this splitter.
 
 The complete setup should look like this:
 
-<img width="850" height="640" alt="image" src="https://github.com/user-attachments/assets/54cae353-1699-4b8b-9424-a7856c60a044" />
+<img width="531.25" height="400" alt="image" src="https://github.com/user-attachments/assets/54cae353-1699-4b8b-9424-a7856c60a044" />
 
 ## Ensure Test Station Directory is Open (VS-Code)
 
@@ -54,7 +60,7 @@ Once this is open and the physical test station is set up, the operator is ready
 When testing a Node90, the operator needs to confirm what kind of Node90 they are working with. The best way to determine that is to look under the node for the Inspextor Product label, as shown below.
 
 ## CC Node
-<img width="850" height="457" alt="node90_back" src="https://github.com/user-attachments/assets/91338298-7956-495c-a92c-ce592eec992c" />
+<img width="723.4" height="400" alt="node90_back" src="https://github.com/user-attachments/assets/91338298-7956-495c-a92c-ce592eec992c" />
 
 Looking on its underside, we can see that this is a "CC" node from the "CC0-10" which means we will need to run a CC Node Test. 
 
