@@ -51,9 +51,11 @@ Note the serial number and Rev here, "R2" means Rev2:
 
 So the test arguments for this particular Supernode are:
 
-SN: 50190
+**SN:** *50190*
 
-Rev: Rev2
+**Rev:** *Rev2*
+
+**Device String Argument:** *super*
 
 So the full test script line is this: 
 
@@ -93,6 +95,7 @@ The order at which this is done shouldn't matter, unless later specified by the 
 
 <img width="400" height="320" alt="Injector_no_poe" src="https://github.com/user-attachments/assets/22295d60-5a1a-4fea-a00a-d3e76810356d" />
 
+
 Next, locate this white cable, labeled 'Data Cable', and plug the other end into the Supernode PoE.
 
 <img width="400" height="400" alt="data_cable" src="https://github.com/user-attachments/assets/52a2a4f7-39bc-40a5-bb7d-9ec880a33be8" />
@@ -100,9 +103,9 @@ Next, locate this white cable, labeled 'Data Cable', and plug the other end into
 
 This will give the Supernode an IP address, while the DC-In component is the new power source for the node.
 
-Below is the complete setup:
+Below is the complete setup. Notice the normal PoE cable is unplugged and unused here:
 
-<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/05c4bec9-a2e2-48ab-8d81-8033890a976f" />
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/05c4bec9-a2e2-48ab-8d81-8033890a976f" />
 
 ---
 
