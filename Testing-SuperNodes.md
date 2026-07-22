@@ -24,17 +24,23 @@ Connect the output of the DC-in component to the 'DC-IN' and ground ('GND') of t
 <img width="400" height="400" alt="dc_in_setup_no_poe" src="https://github.com/user-attachments/assets/42abaa9f-0151-4b1e-97ac-07735af5247c" /> 
 <img width="400" height="400" alt="screwdriver_to_dc_in" src="https://github.com/user-attachments/assets/57d3c871-8167-4547-9636-40c08e3f158e" />
 
+---
+
 ### 2. Connect Supernode Input and Output Channels
 
 <img width="531.43" height="400" alt="image" src="https://github.com/user-attachments/assets/6c759820-01e8-4388-b332-5162e411a17c" />
 
 Note the channels on the node, they should be oriented accordingly.
 
+---
+
 ### 3. Connect PoE and Control Port
 
 **Important Note: It is recommended to plug in PoE first, then plug in the Control Port cable.** This is because sometimes the Supernode has trouble initializing with this connected.
 
 <img width="400" height="400" alt="poe_ctrl_snode" src="https://github.com/user-attachments/assets/26dfc72c-329b-4b5f-8b59-4a6354e4c3ab" />
+
+---
 
 ### 4. Test Arguments 
 
@@ -49,17 +55,29 @@ SN: 50190
 
 Rev: Rev2
 
-### 5. Optional / Conditional Steps
+So the full test script line is this: 
+
+```
+python test.py 1 50190 rev2 super
+```
+
+If you don't know where to put this, [check out this page](https://github.com/Test-Station-Engineer/Testbench-Station/wiki/Testing-SuperNodes#1-connecting-dc-in).
+
+---
+
+### 5. Optional / Conditional Steps Before Testing
 
 This is listed as "Optional / Conditional" because it is something you can do before testing, that is not normally required. But depending on the status of the device you are testing, these steps may need to be done. The working test operator will be notified if this is the case, either prior to testing, or if they encounter issues related to it, and troubleshooting by the test engineer calls for it. The test operator should consult the test engineer for further clarification on any of this if they are curious. 
 
-1. Unplug Control Port to Node / Test Board
+**1. Unplug Control Port to Node / Test Board**
 
 > <img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/9a313b0d-a2b8-431c-8f5b-ccdbe359a27c" />
 
-2. Power DC-In Module in Advance — Assuming the modified DC-In node is being used, use the cable marked "Injector PoE" and plug it into the PoE port of this modified node. **WARNING: It is critical that [the "Connect DC-In Output" step is done first and correctly.](https://github.com/Test-Station-Engineer/Testbench-Station/wiki/Testing-SuperNodes#1-connecting-dc-in). Leaving wire ends exposed from a powered device may result in an electric shock. The test operator is to consult the test engineer or supervisor if confused or in need of assistance with this.**
+**2. Power DC-In Module in Advance** — Assuming the modified DC-In node is being used, use the cable marked "Injector PoE" and plug it into the PoE port of this modified node. **WARNING: It is critical that [the "Connect DC-In Output" step is done first and correctly.](https://github.com/Test-Station-Engineer/Testbench-Station/wiki/Testing-SuperNodes#1-connecting-dc-in). Leaving wire ends exposed from a powered device may result in an electric shock. The test operator is to consult the test engineer or supervisor if confused or in need of assistance with this.**
 
 > <img width="400" height="400" alt="dc_in_poe" src="https://github.com/user-attachments/assets/071536b9-6f36-4eac-9575-28fd45ad0fde" />
+
+---
 
 ### 6. DC-In Testing
 
@@ -85,3 +103,13 @@ This will give the Supernode an IP address, while the DC-In component is the new
 Below is the complete setup:
 
 <img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/05c4bec9-a2e2-48ab-8d81-8033890a976f" />
+
+---
+
+### 7. Removing DC-In
+
+**Before removing the DC-In Outputs from the Supernode, make sure both power to DC-In and the Supernode has been unplugged first!** The outputs can be removed the same way they were installed - with a screwdriver or some other thin, sturdy instrument pressing on the 2 orange plates on either end holding the outputs down.
+
+<img width="400" height="400" alt="screwdriver_to_dc_in" src="https://github.com/user-attachments/assets/57d3c871-8167-4547-9636-40c08e3f158e" />
+
+You can then remove everything else connected to the Supernode in any order. Remember for testing the next Supernode to not plug power back in to the DC-In component until the outputs of it have already been connected to that Supernode.
