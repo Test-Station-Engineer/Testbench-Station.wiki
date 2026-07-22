@@ -73,7 +73,7 @@ This is listed as "Optional / Conditional" because it is something you can do be
 
 > <img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/9a313b0d-a2b8-431c-8f5b-ccdbe359a27c" />
 
-**2. Power DC-In Module in Advance** — Assuming the modified DC-In node is being used, use the cable marked "Injector PoE" and plug it into the PoE port of this modified node. **WARNING: It is critical that [the "Connect DC-In Output" step is done first and correctly.](https://github.com/Test-Station-Engineer/Testbench-Station/wiki/Testing-SuperNodes#1-connecting-dc-in). Leaving wire ends exposed from a powered device may result in an electric shock. The test operator is to consult the test engineer or supervisor if confused or in need of assistance with this.**
+**2. Power DC-In Module in Advance** — Assuming the modified DC-In node is being used, use the cable marked "Injector PoE" and plug it into the PoE port of this modified node. **WARNING: It is critical that [the "Connect DC-In Output" step is done first and correctly.](https://github.com/Test-Station-Engineer/Testbench-Station/wiki/Testing-SuperNodes#1-connect-dc-in-output). Leaving wire ends exposed from a powered device may result in an electric shock. The test operator is to consult the test engineer or supervisor if confused or in need of assistance with this.**
 
 > <img width="400" height="400" alt="dc_in_poe" src="https://github.com/user-attachments/assets/071536b9-6f36-4eac-9575-28fd45ad0fde" />
 
