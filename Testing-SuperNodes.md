@@ -4,7 +4,7 @@ The setup should be done by the test station engineer or supervisor beforehand. 
 
 The following will guide you through plugging successive nodes in for testing.
 
-## Preview of Full Setup
+## Preview of Complete Setup
 Here is a quick reference for what the setup should look like. This will be broken down into steps below.
 
 <img width="883.5" height="665" alt="image" src="https://github.com/user-attachments/assets/48311d99-17ae-4301-9505-b9ee49e6ca8b" />
