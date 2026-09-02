@@ -17,4 +17,31 @@ Here is a quick reference for what the setup should look like. This will be brok
 
 <img width="866" height="729" alt="BatteryBackup_Setup_Full" src="https://github.com/user-attachments/assets/43408aa9-03da-4efb-a707-4de0b5504d10" />
 
+## Plugging in the Next Battery Backup
 
+### 1. Connect Load Machine "Sense" Into Output 1
+
+<img width="450" height="561" alt="Load_Mach_Sense" src="https://github.com/user-attachments/assets/9e90d7a4-ee8c-441a-8bcd-5ea8b487c84f" />
+
+### 2. Connect Node Output to Battery
+
+Channel 1 or 2 of the node can be used. Make sure you are plugging in to the correct side of the battery. The correct side will have the following:
+- Only 1 RJ45 Output, NOT 2.
+- The Test Switch button, as well as "Test Switch" inscribed on the top cover on the same side. 
+- "POWER IN" inscribed on top cover on the same side (in the below case, it uses an older cover with some wear - Image should be replaced in the future).
+<img width="450" height="562" alt="BatteryBackup_to_Node" src="https://github.com/user-attachments/assets/7bf754c8-3755-44f9-9264-c64c18e26c72" />
+
+### 3. Connect Battery Enable Switch (Pink Connectors)
+This step can be done in any order with the others.
+
+<img width="450" height="450" alt="Battery_Enable_Switch" src="https://github.com/user-attachments/assets/9e666865-bb7b-4f0a-ac8a-de9279f20c78" />
+
+### 4. Connect Battery "POWER OUT" to Output 1
+This step can be done in any order with the others.
+
+Use the correct side and port, as shown below. The bottom port is what should be connected to the output. To identify the right side, look for the following features:
+- 2 RJ45 outputs, NOT 1 (Use the bottom port)
+- The pink battery connectors, as well as "BATTERY ENABLE SWITCH" inscribed on the top cover on the same side. 
+- "CONTROLS PORT / POWER OUT" inscribed on top cover on the same side
+
+<img width="450" height="523" alt="BatteryBackup_Output" src="https://github.com/user-attachments/assets/bf9c7ca6-c6c9-43c2-9afc-757a3ef38a3f" />
