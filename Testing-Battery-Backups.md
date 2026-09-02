@@ -69,3 +69,24 @@ For this step, the test operator will either be given batteries to test that alr
 #### Label Placement:
 <img width="394" height="340" alt="BatteryBackup_Alone_3" src="https://github.com/user-attachments/assets/dff6e270-4445-4aae-972f-badaded25177" />
 
+### 2. Test Arguments
+
+So the test arguments for this particular Battery Backup are:
+
+**Node SN:** *40796*
+
+**Battery Backup SN:** *00186*
+
+**Rev:** *Rev2.2*
+
+**Device String Argument:** *BB[Insert Battery Backup SN here]*
+
+So the full test script line is this: 
+
+```
+python test.py 1 40796 rev2.2 BB00186
+```
+
+If you don't know where to put this, [check out this page](https://github.com/Test-Station-Engineer/Testbench-Station/wiki/Testing-Node90-(CC,-CV,-CCUV,-USBC)#ensure-test-station-directory-is-open-vs-code). Press Enter to run the command and start the test.
+
+---
