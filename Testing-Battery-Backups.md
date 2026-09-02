@@ -45,3 +45,27 @@ Use the correct side and port, as shown below. The bottom port is what should be
 - "CONTROLS PORT / POWER OUT" inscribed on top cover on the same side
 
 <img width="450" height="523" alt="BatteryBackup_Output" src="https://github.com/user-attachments/assets/bf9c7ca6-c6c9-43c2-9afc-757a3ef38a3f" />
+
+## Running the Test
+
+This section will contain information about how to run the test and what to look for. This procedure contains some unique quirks that differentiate it from simpler devices like Node90.
+
+### 1. Ensure Device is Labelled
+
+For this step, the test operator will either be given batteries to test that already feature serial number labels, or will be told to assign the serial numbers. 
+
+#### Unlabeled (Left) and Labelled (Right) Batteries Example:
+
+<img width="400" height="800" alt="BatteryBackup_Alone_Unlabeled" src="https://github.com/user-attachments/assets/77fdcd45-00f8-4f24-bd09-d1fe44b63faa" />
+<img width="400" height="800" alt="BatteryBackup_Alone" src="https://github.com/user-attachments/assets/f6dda588-ea2d-41f7-ad22-62b21f628d81" />
+
+
+**If there is a label:** It is good to go. Move to the next step.
+
+**If there is no label:** This is not a big deal, as unlike other devices they might see or test, these devices contain no internal serial number. This means the operator does not need to do anything technical, and only has to place SN labels on the device, as shown below.
+
+**Make sure the label isn't blocking any part of the inscribed diagram.**
+
+#### Label Placement:
+<img width="394" height="340" alt="BatteryBackup_Alone_3" src="https://github.com/user-attachments/assets/dff6e270-4445-4aae-972f-badaded25177" />
+
